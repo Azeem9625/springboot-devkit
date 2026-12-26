@@ -38,7 +38,7 @@ to your Spring Boot project's pom.xml:
 <dependency>
     <groupId>io.github.azeem9625</groupId>
     <artifactId>springboot-devkit</artifactId>
-    <version>0.2.0-SNAPSHOT</version>
+    <version>0.2.0</version>
 </dependency>
 ```
 
